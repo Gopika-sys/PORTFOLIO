@@ -1,0 +1,151 @@
+/* src/pages/Home.css */
+
+.home-container {
+  width: 100%;
+  background-color: #ffffff;
+  overflow-x: hidden;
+}
+
+/* Global Section Spacing */
+.home-section {
+  padding: 100px 10%;
+  display: flex;
+  justify-content: center;
+}
+
+.section-content {
+  width: 100%;
+  max-width: 1200px;
+}
+
+/* Typography & Tags */
+.section-tag {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #2563eb;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.display-title {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: #0f172a;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin-bottom: 30px;
+}
+
+.display-title span {
+  color: #94a3b8;
+}
+
+.lead-text {
+  font-size: 1.25rem;
+  color: #475569;
+  max-width: 700px;
+  line-height: 1.6;
+}
+
+/* Coding Stats Row */
+.stats-row {
+  display: flex;
+  gap: 60px;
+  margin-top: 50px;
+}
+
+.stat-num {
+  display: block;
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: #0f172a;
+  letter-spacing: -1px;
+}
+
+.stat-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+}
+
+/* Projects Header Flex */
+.section-header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 50px;
+}
+
+.text-link {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: gap 0.2s;
+}
+
+.text-link:hover {
+  gap: 12px;
+}
+
+/* Contact CTA Box */
+.cta-box {
+  background: #0f172a;
+  width: 100%;
+  border-radius: 40px;
+  padding: 80px 40px;
+  text-align: center;
+  color: white;
+}
+
+.cta-title {
+  font-size: 3.5rem;
+  font-weight: 900;
+  margin-bottom: 30px;
+  letter-spacing: -2px;
+}
+
+.cta-socials {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  font-size: 1.8rem;
+  margin-bottom: 40px;
+}
+
+.cta-socials a {
+  color: #94a3b8;
+  transition: color 0.3s;
+}
+
+.cta-socials a:hover {
+  color: #ffffff;
+}
+
+.primary-cta-button {
+  display: inline-block;
+  padding: 18px 45px;
+  background: #2563eb;
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 100px;
+  transition: transform 0.2s;
+}
+
+.primary-cta-button:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .display-title { font-size: 2.5rem; }
+  .cta-title { font-size: 2.2rem; }
+  .stats-row { flex-direction: column; gap: 30px; }
+  .home-section { padding: 60px 5%; }
+}

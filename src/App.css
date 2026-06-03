@@ -1,0 +1,156 @@
+﻿/* =========================================
+   GLOBAL THEME & REFINED TYPOGRAPHY
+   ========================================= */
+:root {
+  /* Professional Slate Palette */
+  --bg-deep: #f8fafc;       /* Soft grayish-white for page background */
+  --bg-card: #ffffff;       /* Pure white for UI elements */
+  --text-main: #1e293b;     /* Deep slate for readability */
+  --text-muted: #64748b;    /* Balanced gray for secondary text */
+  --border-color: #e2e8f0;  /* Subtle borders for a clean look */
+  --accent-blue: #2563eb;   /* Refined blue for interactions */
+  
+  /* Platform Accents */
+  --success: #10b981;
+  --warning: #f59e0b;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased; /* Smoother font rendering */
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body, 
+html, 
+#root {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--bg-deep);
+  color: var(--text-main);
+  /* Using a modern system stack for professional feel */
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  line-height: 1.5;
+  overflow-x: hidden;
+}
+
+/* =========================================
+   LAYOUT ENGINE (FULL WIDTH & SPACING)
+   ========================================= */
+.app-root {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-main {
+  width: 100%;
+  padding-top: 90px; /* Increased padding for breathing room */
+  min-height: 100vh;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 1440px; /* Standard wide-screen desktop width */
+  margin: 0 auto;
+  padding: 0 50px; 
+}
+
+/* =========================================
+   MINIMALIST NAVBAR
+   ========================================= */
+.app-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(16px); /* High-end glass effect */
+  border-bottom: 1px solid var(--border-color);
+}
+
+.navbar-inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 18px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar-brand a {
+  font-size: 1.25rem;
+  font-weight: 700; /* Bold but not excessive */
+  color: var(--text-main);
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.navbar-links a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  font-weight: 500; /* Medium weight for professionalism */
+  transition: all 0.2s ease;
+}
+
+.navbar-links a:hover, 
+.navbar-links a.active {
+  color: var(--accent-blue);
+}
+
+/* =========================================
+   REFINED SECTION HEADERS
+   ========================================= */
+.section-header {
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+.section-header h1 {
+  font-size: 2.75rem;
+  font-weight: 800; /* Strong focus */
+  color: var(--text-main);
+  margin-bottom: 16px;
+  letter-spacing: -1px;
+}
+
+.section-header p {
+  color: var(--text-muted);
+  font-size: 1.15rem;
+  font-weight: 400; /* Light weight to balance the bold header */
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* =========================================
+   GLOBAL UTILITIES
+   ========================================= */
+.glass-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+   ========================================= */
+@media (max-width: 1024px) {
+  .app-container { padding: 0 30px; }
+  .navbar-inner { padding: 15px 30px; }
+}
+
+@media (max-width: 768px) {
+  .section-header h1 { font-size: 2.25rem; }
+  .navbar-links { display: none; } /* Use a burger menu in JS for mobile */
+}
